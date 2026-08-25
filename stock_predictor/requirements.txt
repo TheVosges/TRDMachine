@@ -1,0 +1,10 @@
+alpaca-trade-api
+pandas
+numpy
+scikit-learn
+tensorflow
+python-dotenv
+matplotlib
+plotly
+streamlit
+joblib

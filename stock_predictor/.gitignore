@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files 
+__pycache__/ 
+*.py[cod] 
+*$py.class 
+ 
+# Environment variables 
+.env 
+ 
+# Data and Model files 
+data/ 
+models/ 
+ 
+# Notebook checkpoints 
+.ipynb_checkpoints 
+ 
+# IDE / Editor specific 
+.idea/ 
+.vscode/ 
