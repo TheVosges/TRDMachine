@@ -2,6 +2,10 @@
 
 AI Quantitative Stock Predictor, Backtester, and Live Paper Trading Engine built with a Bidirectional GRU + LSTM architecture and a Streamlit dashboard.
 
+## Preview
+
+![Backtest & Prediction Comparison](test_scripts/27_57_vs_22_79.PNG)
+
 ## Structure
 
 - [`stock_predictor/`](stock_predictor/README.md) — Core ML pipeline, Alpaca paper trading engine, backtester, and Streamlit web UI
